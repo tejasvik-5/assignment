@@ -1,0 +1,48 @@
+// Write a program to input two 3 × 3 matrices. Perform and display:
+// (b) Matrix subtraction
+
+#include<stdio.h>
+int main(){
+    int matrix1[3][3], matrix2[3][3], diff[3][3];
+    int i,j;
+    // Input first matrix
+    printf("Enter elements of first 3x3 matrix:\n");
+    for(i = 0; i < 3; i++) {
+        for(j = 0; j < 3; j++) {
+            scanf("%d", &matrix1[i][j]);
+        }
+    }
+    // Print first matrix
+    printf("Enter elements of second 3x3 matrix:\n");
+    for(int i = 0; i < 3; i++) {    
+        for(int j = 0; j < 3; j++) {
+            scanf("%d", &matrix2[i][j]);
+        }
+    }
+    // Input second matrix
+    printf("\nFirst Matrix:\n");
+    for(i = 0; i < 3; i++) {
+        for(j = 0; j < 3; j++) {
+            printf("%d ", matrix1[i][j]);
+        }
+        printf("\n");
+    }
+    // Print second matrix
+    printf("\nSecond Matrix:\n");
+    for(i = 0; i < 3; i++) {
+        for(j = 0; j < 3; j++) {
+            printf("%d ", matrix2[i][j]);
+        }
+        printf("\n");
+    }
+    // Matrix subtraction
+    printf("\nDifference of the two matrix after subtraction:\n");
+    for(i = 0; i < 3; i++) {
+        for(j = 0; j < 3; j++) {
+            diff[i][j] = matrix1[i][j] - matrix2[i][j];
+            printf("%d ", diff[i][j]);
+        }
+        printf("\n");
+    }
+    return 0;
+}
